@@ -1,0 +1,172 @@
+/* =========================
+   Global Styles
+========================= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6fb;
+  color: #0b2545;
+  line-height: 1.6;
+}
+
+/* =========================
+   Header
+========================= */
+header {
+  background: linear-gradient(90deg, #0f62fe, #2fa8ff);
+  color: #ffffff;
+  padding: 22px 10px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* =========================
+   Container
+========================= */
+.container {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #0f62fe;
+}
+
+/* =========================
+   Unit Blocks (Index page)
+========================= */
+.unit {
+  background: #eef4ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.unit h3 {
+  margin: 0 0 8px;
+}
+
+/* =========================
+   Links & Buttons
+========================= */
+a {
+  color: #0f62fe;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a.button,
+.unit a {
+  display: inline-block;
+  padding: 8px 14px;
+  margin-top: 6px;
+  background: #e6f0ff;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+a:hover {
+  background: #d5e7ff;
+}
+
+/* =========================
+   Code Blocks
+========================= */
+pre {
+  background: #0b243f;
+  color: #e6f0ff;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 14px;
+}
+
+code {
+  font-family: Consolas, monospace;
+}
+
+/* =========================
+   Output Section
+========================= */
+.output {
+  background: #102a43;
+  color: #e6f0ff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+/* =========================
+   Forms
+========================= */
+form {
+  margin-top: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 280px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  margin-top: 4px;
+}
+
+input[type="submit"] {
+  margin-top: 12px;
+  padding: 8px 14px;
+  background: #0f62fe;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background: #0b52d4;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  color: #6b7280;
+}
